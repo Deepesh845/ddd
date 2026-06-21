@@ -1,0 +1,6 @@
+{
+  "name": "Expert Data Analyst Studio",
+  "description": "An expert AI data analyst platform for data cleaning, full exploratory data analysis, robust reports, and predictive insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
